@@ -1,0 +1,7 @@
+[
+  {
+    "check": "hero-lines",
+    "target": "section.hero h1",
+    "reason": "The final Traditional Chinese headline is 13 characters (2 lines) and fits cleanly; the synthetic 31-character CJK stress string wraps to 5 lines at hero-xl scale."
+  }
+]

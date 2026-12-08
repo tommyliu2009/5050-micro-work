@@ -1,0 +1,498 @@
+{
+ "start": "2026-12-08T16:14:21.274Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-08T16:22:03.111Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 28,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-08T16:26:14.431Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-08T16:30:00.319Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 5,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "中高齡彈性微工作媒合",
+  "primary": "申請媒合諮詢",
+  "rounds": 3,
+  "start": "2026-12-08T16:14:21.274Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "da473c0a57ced080:7667b010",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "da473c0a57ced080",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "off-grid",
+    "where": "div.closing__links > div.grid > div.span-4.stack-4 > a.footer__mark \"5 5050微工作\"",
+    "msg": "left edge at 103.5px, 23.5px off the page margin at 80px (27 elements, like span.mark.mark--initial)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.closing__links > div.grid > div.span-4.stack-4 > a.footer__mark \"5 5050微工作\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#apply \"申請媒合\"",
+    "msg": "pictures, effects and mocks cover 14% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#apply \"申請媒合\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "h1#hero-h \"5050微工作：中高齡彈性就業\"",
+    "msg": "left edge at 40px, 16px off the page margin at 24px (45 elements); 1 more in this section off the grid too (p.hero__lead at 40px)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "h1#hero-h \"5050微工作：中高齡彈性就業\""
+    ]
+   },
+   {
+    "check": "hero-lines",
+    "where": "section.hero h1",
+    "msg": "the check fills the h1 to 32 characters (this hero's maxChars in heroes.json), not the page's own: it takes 5 lines at 1440, 3 at most",
+    "fix": "the check fills the h1 to this hero's maxChars, not your own: take the next type pairing the deal printed (start.mjs); when the h1 is final and fits, waive it (target: section.hero h1)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-lines"
+    ],
+    "wheres": [
+     "section.hero h1"
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#apply section.section \"申請媒合 留下您的背景與偏好的微工作組合，我們將協助盤點 505\"",
+    "msg": "framed, 150px of the footer shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#apply section.section \"申請媒合 留下您的背景與偏好的微工作組合，我們將協助盤點 505\""
+    ]
+   },
+   {
+    "check": "hero-maxchars",
+    "where": "section.hero.hero--photo section.hero.hero--photo \"5050微工作：中高齡彈性就業 運用勞動部 計畫與五五獎勵 為壯\"",
+    "msg": "with a 32-character h1 (heroes.json maxChars): ends at y 931, past the fold (844): 1.10 screens tall",
+    "fix": "shorten the h1 or give the hero room for the longest headline",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-maxchars"
+    ],
+    "wheres": [
+     "section.hero.hero--photo section.hero.hero--photo \"5050微工作：中高齡彈性就業 運用勞動部 計畫與五五獎勵 為壯\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#subsidy > div.wrap.grid > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#combos \"精選最佳微工作組合 把每週工時控制在 10 至 16 小時，保留完整午後與半週以\"",
+    "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on div.mo-ph__words (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "pinned",
+    "where": "section#combos > div.wrap.mo-ph \"精選最佳微工作組合 把每週工時控制在 10 至 16 小時，保留完整午後與半週以\"",
+    "msg": "held on screen for 2 screens of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#combos \"精選最佳微工作組合\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-h \"5050微工作：中高齡彈性就業\"",
+    "msg": "\"5050微工作：中高齡彈性就業\": no category known to check it against (pass --category, or write the <title> as \"Name: what it is for whom\")",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--photo / section#subsidy",
+    "msg": "116px between these sections, -40% against the median 194px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#subsidy / section#combos",
+    "msg": "269px between these sections, +39% against the median 194px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#steps / section#apply",
+    "msg": "279px between these sections, +44% against the median 194px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#combos / section#steps",
+    "msg": "uneven space at the edge of a band: 116px outside its edge, 32px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.wrap > div.closing__cta.close--photo > div.close__media > img \"photo-f84436554.webp\"",
+    "msg": "8 photographs in more than one look: saturation from 0.12 to 0.43; warm and cool photographs mixed (b* -8 to +17); the odd one out is photo-f84436554.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.nav__menu > div.wrap.grid > div.menu-col.span-4:nth-of-type(1) > a:nth-of-type(1) \"社區共學與文化導覽週工時 12 小時，結合樂齡數位助教\"",
+    "msg": "3 entries of one menu go to the same place (#combos): \"社區共學與文化導覽週工時 12 小時，結合樂齡數位助教\", \"綠色照顧與生態園區週工時 10 小時，保留午後休閒時光\", \"遠距行政與經驗顧問週工時 16 小時，居家辦公免通勤\"",
+    "fix": "give each menu entry its own target (its section, its tab, its page), or show fewer entries",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.hero-text > div.hero__text > div.btn-row > a.btn.btn--secondary \"查看工作組合\"",
+    "msg": "the button \"查看工作組合\" (#cecdca) stands only 1.18:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "main#top > section.hero.hero--photo \"5050微工作：中高齡彈性就業 運用勞動部5050計畫與五五獎勵，為壯世代設計週\"",
+    "msg": "4 flat grounds across the page (#1b1b1b section, #dfdedb section x3, #d3d2ce section, #26251e footer): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-count",
+    "where": "div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary",
+    "msg": "the main action \"申請媒合諮詢\" is on 5 buttons and links: the nav, the hero and the closing call carry it; elsewhere a section has its own action",
+    "fix": "the main action in the nav, the hero and the closing call; give the other sections their own action",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"跳至主要內容\"",
+    "msg": "the first Tab stop is \"跳至主要內容\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"申請媒合\"",
+    "msg": "\"申請媒合\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-send",
+    "where": "section#apply > div.wrap.grid > div.span-6:nth-of-type(1) > form.form \"mailto:hello@5050microwork.example\"",
+    "msg": "the form opens a mail to hello@5050microwork.example: a stand-in until the client gives its form address; list it in the report",
+    "fix": "send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#steps \"四步驟啟動彈性微工作\"",
+    "msg": "pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#apply / footer#contact",
+    "msg": "uneven space at the edge of a band: 51px outside its edge, 94px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fold-cut",
+    "where": "div.hero-text > div.hero__text > div.btn-row > a.btn.btn--secondary \"查看工作組合\"",
+    "msg": "the hero's button \"查看工作組合\" is cut by the bottom of the first screen (8px of its 44px below the fold)",
+    "fix": "size the hero so the heading ends above the fold, or starts below it",
+    "widths": [
+     320
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 144,
+   "layout": 12
+  }
+ },
+ "open": [
+  {
+   "check": "off-grid",
+   "where": "div.closing__links > div.grid > div.span-4.stack-4 > a.footer__mark \"5 5050微工作\"",
+   "msg": "left edge at 103.5px, 23.5px off the page margin at 80px (27 elements, like span.mark.mark--initial)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.closing__links > div.grid > div.span-4.stack-4 > a.footer__mark \"5 5050微工作\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#apply \"申請媒合\"",
+   "msg": "pictures, effects and mocks cover 14% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#apply \"申請媒合\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "h1#hero-h \"5050微工作：中高齡彈性就業\"",
+   "msg": "left edge at 40px, 16px off the page margin at 24px (45 elements); 1 more in this section off the grid too (p.hero__lead at 40px)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "h1#hero-h \"5050微工作：中高齡彈性就業\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#apply section.section \"申請媒合 留下您的背景與偏好的微工作組合，我們將協助盤點 505\"",
+   "msg": "framed, 150px of the footer shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#apply section.section \"申請媒合 留下您的背景與偏好的微工作組合，我們將協助盤點 505\""
+   ]
+  },
+  {
+   "check": "hero-maxchars",
+   "where": "section.hero.hero--photo section.hero.hero--photo \"5050微工作：中高齡彈性就業 運用勞動部 計畫與五五獎勵 為壯\"",
+   "msg": "with a 32-character h1 (heroes.json maxChars): ends at y 931, past the fold (844): 1.10 screens tall",
+   "fix": "shorten the h1 or give the hero room for the longest headline",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-maxchars"
+   ],
+   "wheres": [
+    "section.hero.hero--photo section.hero.hero--photo \"5050微工作：中高齡彈性就業 運用勞動部 計畫與五五獎勵 為壯\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "hero-lines",
+   "where": "section.hero h1",
+   "msg": "the check fills the h1 to 32 characters (this hero's maxChars in heroes.json), not the page's own: it takes 5 lines at 1440, 3 at most",
+   "fix": "the check fills the h1 to this hero's maxChars, not your own: take the next type pairing the deal printed (start.mjs); when the h1 is final and fits, waive it (target: section.hero h1)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-lines"
+   ],
+   "wheres": [
+    "section.hero h1"
+   ],
+   "reason": "The final Traditional Chinese headline is 13 characters (2 lines) and fits cleanly; the synthetic 31-character CJK stress string wraps to 5 lines at hero-xl scale."
+  }
+ ],
+ "warnCount": 22,
+ "at": "2026-12-08T16:30:00.325Z",
+ "openTold": true
+}

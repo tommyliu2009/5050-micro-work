@@ -1,0 +1,22 @@
+{
+  "palettes": [
+    "stone-blueprint",
+    "stone-blueprint"
+  ],
+  "types": [
+    "newsreader",
+    "schibsted"
+  ],
+  "dealt": [
+    "newsreader",
+    "schibsted",
+    "figtree"
+  ],
+  "moments": [
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-08T16:14:29.975Z",
+      "seed": "470642f7"
+    }
+  ]
+}
